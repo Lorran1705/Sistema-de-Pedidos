@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p1",
+    "category": "Pavê",
+    "name": "Pavê de Ouro Branco",
+    "price": 12.5,
+    "stock": 10,
+    "ingredients": "Creme à base de leite condensado, creme de leite, amido de milho, essência de baunilha; camadas de bolacha de maisena; finalizado com bombom Ouro Branco salpicado por cima",
+    "expiry": "7 dias"
+  },
+  {
+    "id": "p2",
+    "category": "Cones",
+    "name": "Cone trufado de Kinder bueno",
+    "price": 9.5,
+    "stock": 10,
+    "ingredients": "Casquinha com calda de chocolate meio amargo; recheio com creme à base de leite condensado, creme de leite e amido de milho; pedaços de biscoito Kinder Bueno; camada de creme de avelã",
+    "expiry": "7 dias"
+  },
+  {
+    "id": "p3",
+    "category": "Cones",
+    "name": "Cone trufado de Oreo",
+    "price": 9.5,
+    "stock": 10,
+    "ingredients": "Casquinha com calda de chocolate meio amargo; recheio com creme à base de leite condensado, creme de leite e recheio da bolacha Oreo; camadas de creme de avelã",
+    "expiry": "7 dias"
+  },
+  {
+    "id": "p4",
+    "category": "Cones",
+    "name": "Cone trufado de Prestigio",
+    "price": 9.5,
+    "stock": 10,
+    "ingredients": "Casquinha com calda de chocolate meio amargo; recheio tipo prestígio composto por leite condensado, creme de leite, amido de milho e coco ralado",
+    "expiry": "7 dias"
+  },
+  {
+    "id": "p5",
+    "category": "Cookies",
+    "name": "Cookie recheado com creme de avelã",
+    "price": 9.5,
+    "stock": 10,
+    "ingredients": "Cookie de massa amanteigada com gotas de chocolate, recheado com creme de avelã",
+    "expiry": "7 dias"
+  }
+]

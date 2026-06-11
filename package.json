@@ -1,0 +1,14 @@
+{
+  "name": "atelie-do-sabor-chatbot",
+  "version": "0.1.0",
+  "description": "Protótipo de chatbot para Ateliê do Sabor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}

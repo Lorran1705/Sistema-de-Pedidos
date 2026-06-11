@@ -1,0 +1,100 @@
+{
+  "cities": [
+    {
+      "name": "Cruzeiro",
+      "state": "SP",
+      "zones": [
+        {
+          "name": "Região Central",
+          "rate": 6,
+          "neighborhoods": [
+            "Centro",
+            "Vila Paulista",
+            "Vila Canevari",
+            "Vila Paulo Romeu",
+            "Vila Celestina"
+          ]
+        },
+        {
+          "name": "Região Norte",
+          "rate": 10,
+          "neighborhoods": [
+            "Jardim América",
+            "Jardim Europa",
+            "Vila Juvenal",
+            "Vila Washington Beleza",
+            "Portal da Mantiqueira",
+            "Retiro da Mantiqueira"
+          ]
+        },
+        {
+          "name": "Região Sul",
+          "rate": 11,
+          "neighborhoods": [
+            "Vila Romana",
+            "Parque Primavera",
+            "Jardim Paraíso",
+            "Residencial das Palmeiras",
+            "Loteamento Residencial Vista Verde",
+            "Vila Comerciários"
+          ]
+        },
+        {
+          "name": "Região Leste",
+          "rate": 12,
+          "neighborhoods": [
+            "Vila Brasil",
+            "Jardim São José",
+            "Jardim Imperial",
+            "CECAP",
+            "Parque Dona Arminda Cândida de Jesus",
+            "Santa Cecília",
+            "Entre Rios",
+            "Distrito Industrial II"
+          ]
+        },
+        {
+          "name": "Região Oeste",
+          "rate": 10,
+          "neighborhoods": [
+            "Vila Pontilhão",
+            "Jardim Residencial dos Metalúrgicos",
+            "Vila Expedicionários Cruzeirenses",
+            "Vila Crispim",
+            "Vila Suely",
+            "Lagoa Dourada I",
+            "Lagoa Dourada II",
+            "Vila Novaes",
+            "Vila Loyelo",
+            "Vila Ana Rosa Novaes",
+            "Vila Regina Célia"
+          ]
+        },
+        {
+          "name": "Distritos e Áreas Rurais",
+          "rate": 12,
+          "neighborhoods": [
+            "Itagaçaba",
+            "Bairro do Norte",
+            "Área Rural de Cruzeiro",
+            "Loteamento Bela Vista",
+            "Loteamento Colinas da Mantiqueira"
+          ]
+        }
+      ],
+      "fallbackRate": 12
+    },
+    {
+      "name": "Lavrinhas",
+      "state": "SP",
+      "zones": [
+        {
+          "name": "Taxa unica",
+          "rate": 12,
+          "neighborhoods": []
+        }
+      ],
+      "fallbackRate": 12
+    }
+  ]
+}

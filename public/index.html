@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ateliê do Sabor - Landing Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Ateliê do Sabor</div>
+      <nav class="tab-nav" aria-label="Navegação principal">
+        <button type="button" class="tab-button active" data-tab="home" id="tab-home">Página inicial</button>
+        <button type="button" class="tab-button" data-tab="shop" id="tab-shop">Produtos</button>
+        <button type="button" class="tab-button" data-tab="account" id="tab-account">Conta</button>
+        <button type="button" class="tab-button" data-tab="referral" id="tab-referral">Indique e Ganhe</button>
+      </nav>
+    </header>
+    <main>
+      <section id="home-page" class="tab-page active">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Doces artesanais</span>
+            <h1>Sabores que deixam qualquer momento mais doce</h1>
+            <p>Do brigadeiro ao bolo de festa, o Ateliê do Sabor prepara delícias caseiras para aniversários, encontros e presentes especiais.</p>
+            <button type="button" class="button" data-action="open-chat">Converse com a gente</button>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card online-card">
+              <h2>Peça online</h2>
+              <p>Use a aba Produtos e os botões para montar seu pedido rapidamente.</p>
+              <button type="button" class="button outline" data-tab-target="shop">Abrir Produtos</button>
+            </div>
+            <div class="hero-card hero-card-accent featured">
+              <span class="badge">Doce do dia</span>
+              <p class="promo-label">Promoção especial</p>
+              <h2>Cookie recheado com creme de avelã</h2>
+              <p>O destaque de hoje com sabor irresistível e pedido 100% pelo chat.</p>
+              <button type="button" class="button outline" data-action="open-chat">Abrir chat</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-about">
+          <div>
+            <h2>Ateliê do Sabor</h2>
+            <p>Somos uma confeitaria artesanal dedicada a transformar doces tradicionais em experiências cheias de carinho. Nossa missão é oferecer sabores caseiros com atendimento rápido e simpático.</p>
+          </div>
+          <div>
+            <h2>Como funciona</h2>
+            <ul>
+              <li>1. Vá para a aba Produtos</li>
+              <li>2. Abra o chat e peça o cardápio</li>
+              <li>3. Finalize com nome e telefone</li>
+            </ul>
+          </div>
+        </section>
+      </section>
+
+      <section id="shop-page" class="tab-page hidden">
+        <div class="shop-layout">
+          <aside class="shop-sidebar">
+            <div class="section-products">
+              <h2>Nosso cardápio</h2>
+              <p>Produtos populares, valores claros e atendimento personalizado.</p>
+              <div id="productCategories" class="product-categories"></div>
+            </div>
+            <div class="admin-panel hidden">
+              <h2>Editar produtos</h2>
+              <p>Altere estoque, validade, preço e ingredientes. As mudanças ficam salvas no banco local.</p>
+              <div id="adminProducts" class="admin-products"></div>
+              <p id="adminMessage" class="form-message"></p>
+            </div>
+            <div class="cart-panel">
+              <h2>Pedido</h2>
+                <div id="cartItems" class="cart-items">
+                  <p>Use a aba Produtos e os botões "Adicionar" para montar seu pedido. Em seguida, vá para Confirmar pedido.</p>
+                </div>
+              <div class="cart-summary">
+                  <div>Total: <strong id="cartTotal">R$0,00</strong></div>
+                  <button type="button" id="checkoutButton" class="button" disabled>Finalizar pedido</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="account-page" class="tab-page hidden">
+        <div class="account-card">
+          <h2>Minha Conta</h2>
+          <div id="accountStatus" class="account-status">
+            <p>Faça login ou crie uma conta para usar cupons, gerar link de indicação e receber confirmação no WhatsApp.</p>
+          </div>
+          <div class="account-forms">
+            <div class="form-panel">
+              <h3>Entrar</h3>
+              <form id="loginForm">
+                <label>Email
+                  <input type="email" id="loginEmail" required />
+                </label>
+                <label>Senha
+                  <input type="password" id="loginPassword" required />
+                </label>
+                <label class="password-toggle">
+                  <input type="checkbox" id="toggleLoginPassword" /> Visualizar senha
+                </label>
+                <button type="submit" class="button">Entrar</button>
+                <p id="loginMessage" class="form-message"></p>
+              </form>
+            </div>
+            <div class="form-panel">
+              <h3>Criar conta</h3>
+              <form id="registerForm">
+                <label>Email
+                  <input type="email" id="registerEmail" required />
+                </label>
+                <label>Senha
+                  <input type="password" id="registerPassword" required />
+                </label>
+                <label>Confirmar senha
+                  <input type="password" id="registerConfirmPassword" required />
+                </label>
+                <label class="password-toggle">
+                  <input type="checkbox" id="toggleRegisterPassword" /> Visualizar senha
+                </label>
+                <label>WhatsApp
+                  <input type="tel" id="registerWhatsapp" placeholder="5511999999999" required />
+                </label>
+                <input type="hidden" id="registerReferral" />
+                <button type="submit" class="button outline">Criar conta</button>
+                <p id="registerMessage" class="form-message"></p>
+              </form>
+            </div>
+          </div>
+          <button type="button" id="logoutButton" class="button outline hidden">Sair</button>
+        </div>
+      </section>
+
+      <section id="referral-page" class="tab-page hidden">
+        <div class="referral-card">
+          <h2>Indique e Ganhe</h2>
+          <p>Gere seu link exclusivo de indicação apenas após efetuar login. Quando alguém criar uma conta a partir desse link, você ganha o cupom <strong>Atelie5</strong>.</p>
+          <button type="button" id="generateReferral" class="button">Gerar link de indicação</button>
+          <div id="referralLinkOutput" class="referral-output"></div>
+          <p id="referralInfo">Faça login para gerar seu link.</p>
+        </div>
+      </section>
+
+      <section id="checkout-page" class="tab-page hidden">
+        <div class="checkout-card">
+          <h2>Finalizar pedido</h2>
+          <p>Seu pedido é gerenciado pela interface. Use a aba Produtos para montar o carrinho e finalize aqui. O link do WhatsApp será gerado com o número do pedido.</p>
+          <div id="checkoutSummary" class="checkout-summary-details">
+            <h3>Resumo do pedido</h3>
+            <div id="checkoutCartItems">Aguarde a confirmação do pedido pelo chat.</div>
+            <div class="delivery-panel">
+              <h3>Entrega</h3>
+              <label>Endereço
+                <input type="text" id="deliveryAddress" placeholder="Rua, número" autocomplete="street-address" />
+              </label>
+              <div class="delivery-grid">
+                <label>Cidade
+                  <input type="text" id="deliveryCity" placeholder="Cruzeiro" value="Cruzeiro" autocomplete="address-level2" />
+                </label>
+                <label>Bairro
+                  <input type="text" id="deliveryNeighborhood" placeholder="Ex: Centro" autocomplete="address-level3" />
+                </label>
+              </div>
+              <label>Complemento
+                <input type="text" id="deliveryComplement" placeholder="Apartamento, referência ou observação" />
+              </label>
+              <p id="deliveryMessage" class="delivery-message">Informe o endereço e o bairro para calcular a taxa.</p>
+            </div>
+            <div class="coupon-panel">
+              <label>Cupom de desconto
+                <input type="text" id="couponCode" placeholder="Digite o cupom" />
+              </label>
+              <button type="button" id="applyCouponButton" class="button outline">Aplicar cupom</button>
+              <p id="couponMessage" class="coupon-message"></p>
+            </div>
+            <div class="payment-panel">
+              <p>Selecione a forma de pagamento abaixo:</p>
+              <label><input type="radio" name="paymentMethod" value="pix" checked /> PIX</label>
+              <label><input type="radio" name="paymentMethod" value="cartao" /> Cartão</label>
+              <label><input type="radio" name="paymentMethod" value="dinheiro" /> Dinheiro</label>
+              <p class="payment-note">*O cupom só pode ser aplicado quando o pagamento for via PIX.</p>
+            </div>
+            <div id="changePanel" class="change-panel hidden">
+              <p>Será necessário troco?</p>
+              <label><input type="radio" name="changeNeeded" value="no" checked /> Não</label>
+              <label><input type="radio" name="changeNeeded" value="yes" /> Sim</label>
+              <div id="changeAmountContainer" class="change-amount hidden">
+                <label>Valor do troco
+                  <input type="text" id="changeAmount" placeholder="Ex: 50,00" />
+                </label>
+                <p class="change-note">Informe o valor em dinheiro que será entregue para receber o troco.</p>
+              </div>
+            </div>
+            <div class="checkout-method">Pagamento: <strong id="checkoutPaymentMethod">PIX</strong></div>
+            <div class="checkout-discount">Desconto: <strong id="checkoutDiscount">R$0,00</strong></div>
+            <div class="checkout-delivery">Entrega: <strong id="checkoutDeliveryFee">R$0,00</strong></div>
+            <div class="checkout-total">Total do pedido: <strong id="checkoutCartTotal">R$0,00</strong></div>
+            <button type="button" id="finalizeOrderButton" class="button">Finalizar pedido</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="chat-panel hidden" id="chat" aria-label="Chat Ateliê do Sabor">
+      <div class="chat-header">
+        <div>
+          <strong>Chat Ateliê do Sabor</strong>
+          <p>Use o chat para cardápio, ingredientes, validade, estoque e taxa de entrega. Ex: "qual minha taxa?", "taxa para Centro" ou "taxas para os bairros".</p>
+        </div>
+        <button id="closeChat" aria-label="Fechar chat">×</button>
+      </div>
+      <ul id="messages" class="messages"></ul>
+      <form id="form" class="composer">
+        <input id="input" autocomplete="off" placeholder="Digite sua mensagem..." />
+        <button>Enviar</button>
+      </form>
+    </div>
+
+    <script>
+      (function() {
+        const protocol = window.location.protocol;
+        const socketScript = document.createElement('script');
+        socketScript.src = protocol === 'http:' || protocol === 'https:' ? '/socket.io/socket.io.js' : 'http://localhost:3000/socket.io/socket.io.js';
+        
+        function loadClient() {
+          // Load client.js inline after socket.io is loaded
+          const clientScript = document.createElement('script');
+          clientScript.src = 'client.js';
+          // Use 'defer' attribute to ensure it runs after DOMContentLoaded
+          clientScript.defer = true;
+          document.head.appendChild(clientScript);
+        }
+        
+        socketScript.onload = loadClient;
+        socketScript.onerror = function() {
+          console.warn('Não foi possível carregar socket.io.js. Verifique se o servidor está rodando em http://localhost:3000.');
+          loadClient();
+        };
+        
+        document.head.appendChild(socketScript);
+      })();
+    </script>
+    <script src="client.js" defer></script>
+  </body>
+</html>
